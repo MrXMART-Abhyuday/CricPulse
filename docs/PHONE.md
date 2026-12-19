@@ -2,7 +2,7 @@
 
 You do not need an RMX number, a USB cable, a computer running in the background or a browser extension on the phone.
 
-1. On the phone, download the Android APK from the private release or this ChatGPT conversation. Tap the downloaded file. If Android asks, allow installation from that specific browser or file manager. Turn that permission back off after installing. Keep Play Protect enabled.
+1. On the phone, download the Android APK from the [v2.1.0 release](https://github.com/MrXMART-Abhyuday/CricPulse/releases/tag/v2.1.0). Tap the downloaded file. If Android asks, allow installation from that specific browser or file manager. Turn that permission back off after installing. Keep Play Protect enabled.
 2. Open CricPulse and allow notifications. In Settings → Phone alerts, open Android notification settings. Enable **Live scoreboard** and **Match alerts**. Enable banner or pop-up alerts for Match alerts if realme UI offers the option. The system decides whether a heads-up or lock-screen alert appears.
 3. Go to Settings → Battery → App battery management → CricPulse. Allow background activity and auto launch where available. Some versions put these under App info → Battery usage. Search Settings for “background activity” or “auto launch” if the names differ. Keep the app out of power-saving restrictions only if you want continuous updates. Monitoring uses battery and mobile data.
 4. Open CricPulse. Leave the top switch on. Tap Test and check the notification shade and sound. The ongoing notification updates silently. Rule alerts use the chime according to your volume, quiet hours, phone ringer and Do Not Disturb settings.
