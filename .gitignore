@@ -1,0 +1,17 @@
+dist/
+build/
+node_modules/
+web-ext-artifacts/
+__pycache__/
+*.pyc
+*.zip
+*.apk
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+*.env*
+local.properties
+.DS_Store
+CricPulse-settings*.json

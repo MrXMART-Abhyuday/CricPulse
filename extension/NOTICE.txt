@@ -1,0 +1,12 @@
+CricPulse is an independent cricket monitor. It is unaffiliated with ESPN or any team.
+
+The local player name and identifier index (players.json) contains information
+from the Cricsheet Register by Stephen Rushe, made available under the Open
+Data Commons Attribution License v1.0. Names, variants and cricket IDs are
+selected, regrouped and supplemented for local search.
+https://cricsheet.org/register/
+https://cricsheet.org/licensing/
+https://opendatacommons.org/licenses/by/1-0/
+
+Live feeds and commentary remain the property of their respective owners.
+No ESPN responses are bundled with the extension.

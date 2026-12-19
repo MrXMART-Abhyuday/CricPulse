@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 280" fill="none">
+<defs>
+<radialGradient id="sky"><stop stop-color="#4b80b7"/><stop offset="1" stop-color="#19385c"/></radialGradient>
+<linearGradient id="field" x2="0" y2="1"><stop stop-color="#38a893"/><stop offset="1" stop-color="#0f4749"/></linearGradient>
+<pattern id="bulbs" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.1" fill="#eeffff"/></pattern>
+<pattern id="crowd" width="23" height="14" patternUnits="userSpaceOnUse"><path stroke-width="2" stroke="#89b8da" d="M3 2h2m4 6h3m7-6h1m-4 9h3"/><path stroke="#fff" d="M1 12h2m9-9h2m7 4h2"/></pattern>
+<g id="light"><path d="M-8 137L-3 0H3L8 137M-7 49L6 61L-7 73L6 85L-7 97L6 109" stroke="#16304f" stroke-width="3"/><path fill="#d2fcff" fill-opacity=".07" d="M-27 8L-210 180H105L24 8Z"/><rect x="-32" y="-18" width="64" height="36" rx="4" fill="#93def4"/><path fill="url(#bulbs)" d="M-30-18h60v36h-60z"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h620v280H0z"/>
+<path d="M120 134L270 123 275 98 280 119 315 120 315 100 334 100 334 114 365 114 365 80 380 80 380 119 391 119 391 104 417 104 417 124 444 124 444 83 456 83 456 72 469 72 469 128 585 136V185H120Z" fill="#25456a"/>
+<use href="#light" transform="translate(306 61) rotate(7) scale(.8)"/><use href="#light" transform="translate(548 54) rotate(14)"/>
+<path d="M0 107Q362 175 620 90V280H0" fill="#132f50"/>
+<path d="M0 111Q362 179 620 94V190Q380 217 0 197" fill="url(#crowd)" opacity=".65"/>
+<path d="M0 107Q362 175 620 90" stroke="#8bd6ee" stroke-width="4"/>
+<path d="M0 138Q362 194 620 129" stroke="#1d4772" stroke-width="11"/>
+<path d="M0 137Q362 193 620 128" stroke="#90e6f8" stroke-dasharray="33 7" stroke-width="3"/>
+<ellipse cx="326" cy="283" rx="421" ry="107" fill="url(#field)" stroke="#122740" stroke-width="14"/>
+<ellipse cx="326" cy="283" rx="403" ry="97" stroke="#7ed9c1" stroke-width="2"/>
+<path d="M519 204l72 76h-48l-58-76zm-110-12l30 88h-60l-11-88zM282 188l-30 92h-85l60-89z" fill="#8be9ae" fill-opacity=".14"/>
+<path d="M291 210h47l82 70H306z" fill="#b2c692" opacity=".7"/>
+<path d="M290 215h65m-58 55h119M316 196v17m-5-17v17m10-17v17m-11-17h12" stroke="#f7fadd" stroke-width="2"/>
+</svg>

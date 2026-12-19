@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "CricPulse \u2013 Cricket Alerts",
+  "version": "2.1.0",
+  "minimum_chrome_version": "127",
+  "description": "Track cricket scores, fixtures and commentary. Create personal alerts for players, wickets, chases and record pace.",
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications",
+    "offscreen"
+  ],
+  "host_permissions": [
+    "https://site.api.espn.com/*",
+    "https://site.web.api.espn.com/*"
+  ],
+  "icons": {
+    "16": "16.png",
+    "32": "32.png",
+    "48": "48.png",
+    "128": "128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "CricPulse",
+    "default_icon": {
+      "16": "16.png",
+      "32": "32.png",
+      "48": "48.png",
+      "128": "128.png"
+    }
+  },
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://site.api.espn.com https://site.web.api.espn.com; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+  }
+}
